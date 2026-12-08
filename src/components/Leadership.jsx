@@ -59,6 +59,15 @@ export default function Leadership() {
                 <a href="tel:+18477540675" className="leader-contact"><Phone size={14} aria-hidden="true" /> (847) 754-0675</a>
               </div>
             </div>
+
+            <div className="leader-profile mt-6">
+              <UserCircle size={48} className="leader-icon" />
+              <div className="leader-info">
+                <h4 className="leader-name">Dhiren Gadhia</h4>
+                <span className="leader-role">Secretary</span>
+                <a href="tel:+17036597777" className="leader-contact"><Phone size={14} aria-hidden="true" /> (703) 659-7777</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>

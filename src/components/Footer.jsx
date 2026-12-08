@@ -1,4 +1,4 @@
-import { Landmark, ArrowRight, Mail, Heart } from 'lucide-react';
+import { Landmark, ArrowRight, Mail, Heart, MapPin } from 'lucide-react';
 
 const ZEFFY_URL = 'https://www.zeffy.com/en-US/donation-form/lohana-usa-formation-support';
 
@@ -20,9 +20,17 @@ export default function Footer() {
             <p className="footer-brand-desc">
               Uniting, empowering, and uplifting the Lohana community across the United States. Together We Grow.
             </p>
-            <a href="mailto:lohanausaorg@gmail.com" className="footer-contact-link">
-              <Mail size={18} /> lohanausaorg@gmail.com
-            </a>
+            <address className="footer-contact-list">
+              <span className="footer-contact-address">
+                <MapPin size={18} aria-hidden="true" /> 1310 Pristine Way, Sugar Land, TX 77479
+              </span>
+              <a href="mailto:lohanausaorg@gmail.com" className="footer-contact-link">
+                <Mail size={18} aria-hidden="true" /> lohanausaorg@gmail.com
+              </a>
+              <a href="mailto:lohanausa.info@gmail.com" className="footer-contact-link">
+                <Mail size={18} aria-hidden="true" /> lohanausa.info@gmail.com
+              </a>
+            </address>
           </div>
 
           <div className="footer-newsletter">
@@ -57,6 +65,10 @@ export default function Footer() {
         </div>
 
         <hr className="footer-divider" />
+
+        <p className="footer-nonprofit-note">
+          Lohana USA is a registered 501(c)(3) nonprofit organization (EIN: 42-5248559), and all donations are tax-deductible to the extent permitted by law.
+        </p>
 
         <div className="footer-bottom-grid">
           <div className="copyright-info">
@@ -125,6 +137,28 @@ export default function Footer() {
           max-width: 540px;
         }
 
+        .footer-contact-list {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0.75rem;
+          margin-top: 0.5rem;
+          font-style: normal;
+        }
+
+        .footer-contact-address {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.5rem;
+          color: var(--text-secondary);
+          font-size: 1rem;
+        }
+
+        .footer-contact-address svg {
+          color: var(--gold-light);
+          flex-shrink: 0;
+        }
+
         .footer-contact-link {
           display: inline-flex;
           align-items: center;
@@ -133,8 +167,14 @@ export default function Footer() {
           text-decoration: none;
           font-weight: 500;
           font-size: 1rem;
-          margin-top: 0.5rem;
           transition: all 0.3s ease;
+        }
+
+        .footer-nonprofit-note {
+          font-size: 0.875rem;
+          line-height: 1.6;
+          color: var(--text-secondary);
+          margin-bottom: 1.5rem;
         }
 
         .footer-contact-link:hover {
@@ -297,6 +337,9 @@ export default function Footer() {
           .copyright-info {
             flex-direction: column;
             gap: 0.75rem;
+          }
+          .footer-nonprofit-note {
+            text-align: center;
           }
         }
       `}</style>
